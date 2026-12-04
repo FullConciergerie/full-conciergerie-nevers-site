@@ -2,14 +2,14 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: "Full Conciergerie — channel manager certifié Airbnb & Booking.com, avec assistant IA",
+  title: "Full Conciergerie — channel manager certifié Airbnb, Booking.com, Expedia, Vrbo et plus, avec assistant IA",
   description:
-    "Channel manager certifié en connexion directe avec Airbnb et Booking.com, assistant IA qui agit à votre place, missions, prestataires, linge, avis et facturation : le logiciel qui fait tourner notre conciergerie, ouvert aux propriétaires et aux conciergeries du label.",
+    "Channel manager certifié en connexion directe avec Airbnb, Booking.com, Expedia, Vrbo, Agoda, Google et les autres plateformes, assistant IA qui agit à votre place, missions, prestataires, linge, avis et facturation : le logiciel qui fait tourner notre conciergerie, ouvert aux propriétaires et aux conciergeries du label.",
   alternates: { canonical: 'https://full-nevers-conciergerie.fr/application' },
   openGraph: {
     title: "Full Conciergerie — channel manager certifié, assistant IA",
     description:
-      "Connexion directe certifiée avec Airbnb et Booking.com, assistant IA qui agit, terrain, linge et facturation au même endroit. Le logiciel qui fait tourner notre conciergerie à Nevers, ouvert à la vôtre.",
+      "Connexion directe certifiée avec Airbnb, Booking.com, Expedia, Vrbo et les autres plateformes, assistant IA qui agit, terrain, linge et facturation au même endroit. Le logiciel qui fait tourner notre conciergerie à Nevers, ouvert à la vôtre.",
     url: 'https://full-nevers-conciergerie.fr/application',
   },
 };
@@ -161,7 +161,7 @@ export default function ApplicationPage() {
         <div className="container">
           <div className="fca-cert">
             <span className="seal">✓</span>
-            <span className="txt">Channel manager certifié · Airbnb &amp; Booking.com</span>
+            <span className="txt">Channel manager certifié · Airbnb · Booking.com · Expedia · Vrbo · Agoda · Google</span>
           </div>
           <p className="eyebrow">
             Propriétaires &amp; conciergeries <span className="or-mark">—</span> L&apos;application
@@ -174,7 +174,7 @@ export default function ApplicationPage() {
             <em>Et une IA qui agit pour vous.</em>
           </h1>
           <p className="lede">
-            Calendriers, prix et messages synchronisés en direct avec Airbnb et Booking.com. Ménages,
+            Calendriers, prix et messages synchronisés en direct avec Airbnb, Booking.com, Expedia, Vrbo et les autres plateformes. Ménages,
             linge, avis, extras et factures qui se gèrent tout seuls. Un assistant à qui vous dites
             « bloque ce logement samedi » — et c&apos;est fait. Construit par une conciergerie qui pilote plus
             de 40 logements, pour celles qui veulent en piloter davantage sans s&apos;épuiser.
@@ -224,12 +224,12 @@ export default function ApplicationPage() {
               01 <span className="or-mark">—</span> Full Channel · Channel manager certifié
             </p>
             <h2 className="title">
-              Airbnb et Booking.com, <em>branchés en direct.</em>
+              Toutes vos plateformes, <em>branchées en direct.</em>
             </h2>
             <p className="lede">
               Fini l&apos;abonnement à un channel manager d&apos;un côté, à un logiciel de ménage de l&apos;autre.
               Full Channel est intégré à l&apos;application, et il a passé la certification officielle de
-              connexion aux plateformes.
+              connexion aux plateformes : Airbnb, Booking.com, Expedia, Vrbo, Agoda, Google et bien d&apos;autres.
             </p>
             <span className="gold-rule" />
           </div>
@@ -252,7 +252,7 @@ export default function ApplicationPage() {
                 <div className="fca-cal-row">
                   <span className="n">Le Clos des Tanneurs</span>
                   <span className="p">128 €</span>
-                  <span className="src"><span className="fca-src">AIRBNB</span><span className="fca-src">BOOKING</span></span>
+                  <span className="src"><span className="fca-src">EXPEDIA</span><span className="fca-src">VRBO</span></span>
                   <span className="c">Libre · minimum 2 nuits, nuit isolée vendable</span>
                 </div>
                 <div className="fca-cal-row">
@@ -273,12 +273,12 @@ export default function ApplicationPage() {
               <p>
                 Disponibilités, <strong>prix par nuit</strong>, durée minimale, heure limite de réservation
                 du jour même, nuits isolées entre deux séjours : vous réglez tout depuis l&apos;application, et
-                c&apos;est poussé <strong>en direct</strong> sur Airbnb et Booking.com. Plus de double
+                c&apos;est poussé <strong>en direct</strong> sur Airbnb, Booking.com, Expedia, Vrbo, Agoda et les autres. Plus de double
                 réservation, plus de calendrier oublié.
               </p>
               <p>
                 Dès qu&apos;un voyageur réserve, vous êtes <strong>notifié</strong>, la mission ménage se crée
-                toute seule et part au bon prestataire. Les messages des voyageurs Airbnb et Booking
+                toute seule et part au bon prestataire. Les messages des voyageurs de toutes les plateformes
                 arrivent <strong>dans la même messagerie</strong> que votre équipe.
               </p>
               <p>
@@ -332,12 +332,12 @@ export default function ApplicationPage() {
                 </div>
                 <div className="fca-bubble in">
                   <span className="who">Assistant</span>
-                  C&apos;est noté. Voici ce que je vais faire — Airbnb et Booking.com seront mis à jour.
+                  C&apos;est noté. Voici ce que je vais faire — toutes vos plateformes seront mises à jour.
                 </div>
               </div>
               <div className="fca-action">
                 <span className="h">Aperçu de l&apos;action</span>
-                <span className="t">Fermer Studio Pont-Neuf · nuits du 20 et du 21 décembre · 2 plateformes</span>
+                <span className="t">Fermer Studio Pont-Neuf · nuits du 20 et du 21 décembre · toutes les plateformes</span>
                 <div className="b">
                   <span className="ok">Confirmer</span>
                   <span className="no">Annuler</span>
@@ -561,8 +561,8 @@ export default function ApplicationPage() {
               <h3>Fini les groupes WhatsApp à dépouiller le soir.</h3>
               <p>
                 Gestionnaire, prestataires et propriétaires échangent <strong>dans l&apos;application</strong>,
-                chaque message rattaché à sa mission. Les messages des voyageurs <strong>Airbnb et
-                Booking.com</strong> y arrivent aussi, avec une alerte. L&apos;historique reste, même quand
+                chaque message rattaché à sa mission. Les messages des voyageurs <strong>de toutes vos
+                plateformes</strong> y arrivent aussi, avec une alerte. L&apos;historique reste, même quand
                 l&apos;équipe change.
               </p>
               <p>
@@ -770,9 +770,9 @@ export default function ApplicationPage() {
               <ul>
                 <li>Logements et fiches détaillées</li>
                 <li>Planning et missions</li>
-                <li>Channel manager certifié Airbnb &amp; Booking.com</li>
+                <li>Channel manager certifié multi-plateformes</li>
                 <li>Prix, durées minimales, fermetures de dates</li>
-                <li>Messagerie équipe + voyageurs Airbnb et Booking</li>
+                <li>Messagerie équipe + voyageurs de toutes les plateformes</li>
                 <li>Assistant IA qui agit, avec confirmation</li>
                 <li>Avis voyageurs en 5 catégories</li>
                 <li>Incidents</li>
@@ -1040,7 +1040,7 @@ export default function ApplicationPage() {
           <p>
             Nous n&apos;avons pas conçu ce logiciel pour le vendre. Nous l&apos;avons conçu parce que nous en
             avions besoin, et il tient parce qu&apos;il tourne tous les jours chez nous — jusqu&apos;à la
-            connexion directe avec Airbnb et Booking.com. Si votre conciergerie ressemble à la nôtre, il
+            connexion directe avec Airbnb, Booking.com et les autres plateformes. Si votre conciergerie ressemble à la nôtre, il
             vous ira.
           </p>
           <span className="gold-rule" />
