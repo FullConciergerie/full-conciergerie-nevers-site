@@ -125,6 +125,9 @@ const css = `
 .fca-extra .l{font-size:14px;color:var(--vert-deep);font-weight:500}
 .fca-extra .d{font-size:12px;color:var(--texte-mute)}
 
+.fca-hero h1{font-size:clamp(42px,6.4vw,92px);line-height:1;letter-spacing:-.02em;max-width:15ch;margin:18px 0 28px;color:var(--ivoire)}
+.fca-hero h1 em{color:var(--or);font-style:italic}
+.fca-hero .lede{font-size:clamp(17px,1.4vw,20px);line-height:1.6;color:rgba(245,241,232,.78);max-width:60ch;margin-bottom:36px}
 .fca-cert{display:inline-flex;align-items:center;gap:12px;margin-bottom:22px;padding:9px 16px 9px 10px;border:1px solid rgba(201,168,104,.55);background:rgba(201,168,104,.08)}
 .fca-cert .seal{width:30px;height:30px;border-radius:50%;border:1.5px solid var(--or);display:flex;align-items:center;justify-content:center;color:var(--or);font-size:14px;font-weight:700;flex:none}
 .fca-cert .txt{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--or)}
@@ -154,7 +157,7 @@ export default function ApplicationPage() {
       <style dangerouslySetInnerHTML={{ __html: css }} />
 
       {/* ------------------------------------------------------------ HERO */}
-      <section className="bg-charbon">
+      <section className="bg-charbon fca-hero">
         <div className="container">
           <div className="fca-cert">
             <span className="seal">✓</span>
