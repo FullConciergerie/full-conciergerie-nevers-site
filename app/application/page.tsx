@@ -4,7 +4,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: "Full Conciergerie — channel manager certifié Airbnb, Booking.com, Expedia, Vrbo et plus, avec assistant IA",
   description:
-    "Channel manager certifié en connexion directe avec Airbnb, Booking.com, Expedia, Vrbo, Agoda, Google et les autres plateformes, assistant IA qui agit à votre place, missions, prestataires, linge, avis et facturation : le logiciel qui fait tourner notre conciergerie, ouvert aux propriétaires et aux conciergeries du label.",
+    "Channel manager certifié en connexion directe avec Airbnb, Booking.com, Expedia, Vrbo, Agoda, Google et les autres plateformes, assistant IA qui agit à votre place, missions, prestataires, linge, avis et facturation : le logiciel qui fait tourner notre conciergerie, ouvert aux propriétaires et aux conciergeries de la communauté.",
   alternates: { canonical: 'https://full-nevers-conciergerie.fr/application' },
   openGraph: {
     title: "Full Conciergerie — channel manager certifié, assistant IA",
@@ -128,6 +128,19 @@ const css = `
 .fca-hero h1{font-size:clamp(42px,6.4vw,92px);line-height:1;letter-spacing:-.02em;max-width:15ch;margin:18px 0 28px;color:var(--ivoire)}
 .fca-hero h1 em{color:var(--or);font-style:italic}
 .fca-hero .lede{font-size:clamp(17px,1.4vw,20px);line-height:1.6;color:rgba(245,241,232,.78);max-width:60ch;margin-bottom:36px}
+.fca-vs{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--ligne);border:1px solid var(--ligne);margin-top:clamp(40px,5vw,64px)}
+@media(max-width:760px){.fca-vs{grid-template-columns:1fr}}
+.fca-vs>div{background:var(--ivoire);padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;gap:12px}
+.fca-vs>div.us{background:var(--vert-deep)}
+.fca-vs .h{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--texte-mute)}
+.fca-vs .us .h{color:var(--or)}
+.fca-vs ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.fca-vs li{font-size:15.5px;color:var(--texte-mute);display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--ligne);padding-bottom:10px}
+.fca-vs li s{text-decoration-color:rgba(176,70,60,.6)}
+.fca-vs .us li{color:rgba(245,241,232,.86);border-bottom-color:rgba(245,241,232,.12)}
+.fca-vs .us li b{color:var(--or);font-weight:600;font-family:var(--mono);font-size:12px;letter-spacing:.08em}
+.fca-vs .tot{font-family:var(--serif);font-size:26px;color:var(--vert-deep);margin-top:6px}
+.fca-vs .us .tot{color:var(--ivoire)}
 .fca-cert{display:inline-flex;align-items:center;gap:12px;margin-bottom:22px;padding:9px 16px 9px 10px;border:1px solid rgba(201,168,104,.55);background:rgba(201,168,104,.08)}
 .fca-cert .seal{width:30px;height:30px;border-radius:50%;border:1.5px solid var(--or);display:flex;align-items:center;justify-content:center;color:var(--or);font-size:14px;font-weight:700;flex:none}
 .fca-cert .txt{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--or)}
@@ -171,12 +184,13 @@ export default function ApplicationPage() {
             <br />
             Une seule application.
             <br />
-            <em>Et une IA qui agit pour vous.</em>
+            <em>Et un assistant qui agit pour vous.</em>
           </h1>
           <p className="lede">
-            Calendriers, prix et messages synchronisés en direct avec Airbnb, Booking.com, Expedia, Vrbo et les autres plateformes. Ménages,
-            linge, avis, extras et factures qui se gèrent tout seuls. Un assistant à qui vous dites
-            « bloque ce logement samedi » — et c&apos;est fait. Construit par une conciergerie qui pilote plus
+            Channel manager, prix, boutique d&apos;extras, ménages, courses, avis, factures : ce qui vous
+            demandait cinq ou six logiciels tient dans une seule application, synchronisée en direct avec
+            Airbnb, Booking.com, Expedia, Vrbo et les autres plateformes. Et un assistant à qui vous dites
+            « bloque ce logement samedi » — c&apos;est fait. Construit par une conciergerie qui pilote plus
             de 40 logements, pour celles qui veulent en piloter davantage sans s&apos;épuiser.
           </p>
           <div className="hero-actions">
@@ -216,6 +230,55 @@ export default function ApplicationPage() {
         </div>
       </section>
 
+      {/* ------------------------------------------------ 00 TOUT-EN-UN */}
+      <section className="bg-ivoire">
+        <div className="container">
+          <div className="section-head">
+            <p className="eyebrow">
+              Tout-en-un <span className="or-mark">—</span> Économies &amp; temps gagné
+            </p>
+            <h2 className="title">
+              Six logiciels à payer. <em>Ou un seul.</em>
+            </h2>
+            <p className="lede">
+              Jusqu&apos;ici, faire tourner une conciergerie, c&apos;était un abonnement par besoin, des
+              données recopiées d&apos;un outil à l&apos;autre, et des soirées à tout recouper. Ici, tout est
+              inclus, et tout se parle.
+            </p>
+            <span className="gold-rule" />
+          </div>
+
+          <div className="fca-vs">
+            <div>
+              <span className="h">Avant</span>
+              <ul>
+                <li><s>Un channel manager</s><span>abonnement</span></li>
+                <li><s>Un logiciel de prix</s><span>abonnement</span></li>
+                <li><s>Une boutique d&apos;extras</s><span>abonnement</span></li>
+                <li><s>Un planning des ménages</s><span>abonnement</span></li>
+                <li><s>Un outil pour les courses et le linge</s><span>tableur</span></li>
+                <li><s>Un livret d&apos;accueil numérique</s><span>abonnement</span></li>
+                <li><s>Les factures propriétaires et prestataires</s><span>à la main</span></li>
+              </ul>
+              <span className="tot">Cinq à six factures par mois.</span>
+            </div>
+            <div className="us">
+              <span className="h">Avec Full Conciergerie</span>
+              <ul>
+                <li>Channel manager certifié <b>INCLUS</b></li>
+                <li>Prix et règles de réservation <b>INCLUS</b></li>
+                <li>Boutique d&apos;extras voyageurs <b>INCLUS</b></li>
+                <li>Missions, prestataires, rapports photo <b>INCLUS</b></li>
+                <li>Courses, réassorts et linge <b>INCLUS</b></li>
+                <li>Livret d&apos;accueil avec assistant IA <b>INCLUS</b></li>
+                <li>Factures propriétaires, prestataires, voyageurs <b>INCLUS</b></li>
+              </ul>
+              <span className="tot">Un seul outil. Des heures rendues chaque semaine.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* --------------------------------------------- 01 CHANNEL MANAGER */}
       <section className="bg-charbon">
         <div className="container">
@@ -227,8 +290,8 @@ export default function ApplicationPage() {
               Toutes vos plateformes, <em>branchées en direct.</em>
             </h2>
             <p className="lede">
-              Fini l&apos;abonnement à un channel manager d&apos;un côté, à un logiciel de ménage de l&apos;autre.
-              Full Channel est intégré à l&apos;application, et il a passé la certification officielle de
+              Le channel manager n&apos;est plus un abonnement de plus : Full Channel est intégré à
+              l&apos;application, et il a passé la certification officielle de
               connexion aux plateformes : Airbnb, Booking.com, Expedia, Vrbo, Agoda, Google et bien d&apos;autres.
             </p>
             <span className="gold-rule" />
@@ -318,8 +381,8 @@ export default function ApplicationPage() {
               <p>
                 Côté voyageurs, le livret répond jour et nuit. Et quand il ne sait pas, <strong>vous êtes
                 prévenu dans la minute</strong>, dans l&apos;application ou sur Telegram, pour répondre
-                vous-même. Vous pilotez même votre conciergerie <strong>depuis Claude</strong>, grâce à notre
-                connecteur.
+                vous-même. Et si vous le souhaitez, vous pouvez <strong>connecter l&apos;application à votre propre
+                intelligence artificielle</strong>.
               </p>
             </div>
 
@@ -359,8 +422,9 @@ export default function ApplicationPage() {
               Le 1er du mois ne vous prendra <em>plus la soirée.</em>
             </h2>
             <p className="lede">
-              Le linge et les réassorts se calculent en temps réel, logement par logement, à partir des
-              check-outs réels. Et les factures voyageurs, taxe de séjour comprise, sortent en un clic.
+              Factures des propriétaires, paiements des prestataires, factures des voyageurs : tout est
+              calculé à partir des missions réellement faites. Vous vérifiez, vous validez, c&apos;est envoyé
+              dans votre logiciel comptable.
             </p>
             <span className="gold-rule" />
           </div>
@@ -371,47 +435,49 @@ export default function ApplicationPage() {
                 <span className="fca-dot" />
                 <span className="fca-dot" />
                 <span className="fca-dot" />
-                <span className="fca-bar-t">Facturation mensuelle — septembre</span>
+                <span className="fca-bar-t">Facturation du mois — novembre</span>
               </div>
               <div className="fca-body">
                 <div className="fca-rows">
                   <div className="fca-row">
-                    <span className="n">Villa Belvédère</span>
-                    <span className="a">484,00 €</span>
-                    <span className="c">11 lits × 4 check-outs</span>
+                    <span className="n">Propriétaire · Villa Belvédère</span>
+                    <span className="a">1 284,00 €</span>
+                    <span className="c">Commission + 4 ménages + réassorts</span>
                   </div>
                   <div className="fca-row">
-                    <span className="n">Le Clos des Tanneurs</span>
-                    <span className="a">315,00 €</span>
-                    <span className="c">3 lits × 5 check-outs + réassorts</span>
+                    <span className="n">Prestataire · Camille</span>
+                    <span className="a">612,00 €</span>
+                    <span className="c">17 missions validées avec rapport photo</span>
                   </div>
                   <div className="fca-row">
-                    <span className="n">Studio Pont-Neuf</span>
-                    <span className="a">216,00 €</span>
-                    <span className="c">1 lit × 6 check-outs + réassorts</span>
+                    <span className="n">Voyageurs · 23 séjours</span>
+                    <span className="a">23 factures</span>
+                    <span className="c">Taxe de séjour sur une ligne à part</span>
                   </div>
                 </div>
                 <div className="fca-total">
-                  <span className="l">Total à facturer</span>
-                  <span className="v">1 015,00 €</span>
+                  <span className="l">Statut</span>
+                  <span className="v">Prêt à vérifier</span>
                 </div>
               </div>
             </div>
 
             <div className="fca-prose">
-              <h3>Chaque drap compté, sans que personne ne compte.</h3>
+              <h3>Vous ne faites plus les factures. Vous les vérifiez.</h3>
               <p>
-                <strong>La facture du propriétaire est prête avant que vous y pensiez.</strong> Vous
-                n&apos;ouvrez plus un tableur le 1er du mois pour recompter des housses en vous demandant
-                s&apos;il ne manque pas une rotation.
+                <strong>Propriétaires d&apos;un côté, prestataires de l&apos;autre</strong> : chaque mois, les
+                montants se calculent à partir des missions validées, des commissions et des réassorts. Plus
+                de soirée à recouper un planning, des messages et un tableur.
               </p>
               <p>
-                C&apos;est la première chose que nous avons supprimée chez nous, parce que c&apos;était la
-                plus pénible — et celle où l&apos;on perdait de l&apos;argent sans le voir.
+                Un coup d&apos;œil, un clic, et les factures partent en brouillon dans votre{' '}
+                <strong>logiciel comptable</strong> (Pennylane aujourd&apos;hui, d&apos;autres connecteurs
+                arrivent). Le détail est visible ligne par ligne : le propriétaire ne conteste plus un total,
+                il lit un décompte.
               </p>
               <p>
-                Le détail étant visible ligne par ligne, la conversation avec le propriétaire change de
-                nature : il ne conteste plus un total, il lit un décompte.
+                Vous lavez le linge vous-même ? Les kits sont comptés aussi, logement par logement, à partir
+                des départs réels.
               </p>
             </div>
           </div>
@@ -663,7 +729,12 @@ export default function ApplicationPage() {
             </div>
 
             <div className="fca-prose">
-              <h3>Cinq notes plutôt qu&apos;une, et une prime qui se mérite.</h3>
+              <h3>Vos prestataires savent que le voyageur les note.</h3>
+              <p>
+                Le vrai problème des conciergeries qui travaillent avec des prestataires, c&apos;est
+                l&apos;effort inégal d&apos;un passage à l&apos;autre. Ici, <strong>chaque ménage est jugé par
+                le voyageur qui arrive</strong> : vous voyez qui tient le niveau, et chacun le sait.
+              </p>
               <p>
                 La veille de son départ, le voyageur note <strong>cinq sujets</strong> : la propreté à son
                 arrivée, son arrivée, le logement et ses équipements, l&apos;emplacement, et ce qu&apos;il
@@ -805,6 +876,7 @@ export default function ApplicationPage() {
               <span className="h">Logistique</span>
               <ul>
                 <li>Packs linge par logement</li>
+                <li>Linge à laver en priorité, selon les arrivées</li>
                 <li>Suivi du linge en circulation</li>
                 <li>Courses et réassorts</li>
                 <li>Dépôt chez nos partenaires ou en point relais</li>
@@ -874,8 +946,9 @@ export default function ApplicationPage() {
               <h3>Le linge, partout en France</h3>
               <p>
                 Le linge sale est <strong>déposé chez nos partenaires ou en point relais</strong>, selon la
-                formule choisie : avec repassage ou sans. Ce qui part, ce qui revient, ce qui circule :
-                tout vit dans l&apos;application, et le linge cesse d&apos;être le point aveugle de votre
+                formule choisie : avec repassage ou sans. Et si vous le lavez vous-même, l&apos;application
+                vous montre <strong>quel linge laver en premier</strong>, selon les prochaines arrivées. Ce
+                qui part, ce qui revient, ce qui circule : tout vit dans l&apos;application, et le linge cesse d&apos;être le point aveugle de votre
                 marge.
               </p>
             </article>
@@ -883,19 +956,19 @@ export default function ApplicationPage() {
         </div>
       </section>
 
-      {/* ----------------------------------------------- 09 LABEL */}
+      {/* ----------------------------------------------- 09 COMMUNAUTÉ */}
       <section className="bg-charbon">
         <div className="container">
           <div className="section-head">
             <p className="eyebrow">
-              11 <span className="or-mark">—</span> Conciergeries du label
+              11 <span className="or-mark">—</span> La communauté Full Conciergerie
             </p>
             <h2 className="title">
               Votre conciergerie, votre marque. <em>Notre outil.</em>
             </h2>
             <p className="lede">
-              Le label Full Conciergerie réunit des conciergeries indépendantes qui travaillent avec nos
-              méthodes et notre logiciel, chacune sous son propre nom.
+              La communauté Full Conciergerie réunit des conciergeries indépendantes qui travaillent avec
+              nos méthodes et notre logiciel, chacune sous son propre nom.
             </p>
             <span className="gold-rule" />
           </div>
@@ -929,9 +1002,9 @@ export default function ApplicationPage() {
           </div>
 
           <div className="hero-actions" style={{ marginTop: 'clamp(32px,4vw,48px)' }}>
-            <Link className="btn btn-gold" href="/lancer-une-conciergerie">
-              Rejoindre le label <span className="arrow">→</span>
-            </Link>
+            <a className="btn btn-gold" href="https://fullconciergerie.fr/inscription">
+              Rejoindre la communauté <span className="arrow">→</span>
+            </a>
           </div>
           <p className="fca-note">30 jours offerts sur tout votre portefeuille · Sans engagement</p>
         </div>
@@ -979,7 +1052,7 @@ export default function ApplicationPage() {
 
             <div className="fca-offer">
               <span className="tag">Vous êtes une conciergerie</span>
-              <h3>Rejoignez le label, gardez votre nom.</h3>
+              <h3>Rejoignez la communauté, gardez votre nom.</h3>
               <p>
                 Votre espace de gestion à votre marque : vos logements, vos prestataires, vos propriétaires,
                 le planning, la messagerie, les avis et la facturation. Rien à installer.
@@ -991,9 +1064,9 @@ export default function ApplicationPage() {
                 30 jours <em>offerts</em>
               </p>
               <div className="go">
-                <Link className="btn btn-gold-outline" href="/lancer-une-conciergerie">
-                  Rejoindre le label <span className="arrow">→</span>
-                </Link>
+                <a className="btn btn-gold-outline" href="https://fullconciergerie.fr/inscription">
+                  Rejoindre la communauté <span className="arrow">→</span>
+                </a>
               </div>
             </div>
 
