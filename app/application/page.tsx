@@ -14,6 +14,22 @@ export const metadata: Metadata = {
   },
 };
 
+/** Questions fréquentes : affichées en bas de page et déclarées aux moteurs de recherche. */
+const FAQ: { q: string; a: string }[] = [
+  {
+    q: "Je viens d'un autre logiciel, comment se passe le changement ?",
+    a: "La migration est offerte. Que vous veniez de SuperHote, Smoobu, Lodgify, Beds24 ou d'un autre outil, nous reprenons gratuitement vos logements, vos réservations, vos propriétaires et vos prestataires : vous n'avez rien à ressaisir. Nous vous accompagnons à chaque étape, jusqu'à la connexion directe de vos annonces à Airbnb, Booking et Expedia. Vous créez votre compte, vous nous dites d'où vous venez, et nous préparons le changement avec vous.",
+  },
+  {
+    q: "Faut-il installer quelque chose ?",
+    a: "Non, rien à installer. L'application s'ouvre dans le navigateur, sur ordinateur comme sur téléphone, pour vous comme pour votre équipe.",
+  },
+  {
+    q: "Puis-je essayer avant de m'engager ?",
+    a: "Oui. Une conciergerie essaie pendant 30 jours offerts sur l'ensemble de ses logements, sans engagement. Un propriétaire lance sa première mission sans frais de plateforme.",
+  },
+];
+
 const css = `
 .fca-mock{background:var(--ivoire);border:1px solid var(--ligne);box-shadow:0 24px 60px -32px rgba(15,38,37,.35)}
 .fca-mock.dark{background:#12201f;border-color:rgba(245,241,232,.14);box-shadow:0 30px 70px -30px rgba(0,0,0,.6)}
@@ -160,6 +176,11 @@ const css = `
 .fca-action .b span{flex:1;text-align:center;padding:9px;font-size:12.5px;font-weight:600;letter-spacing:.03em}
 .fca-action .b .ok{background:var(--or);color:var(--vert-deep)}
 .fca-action .b .no{border:1px solid rgba(245,241,232,.2);color:rgba(245,241,232,.7)}
+.fca-migr{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-top:22px;padding:14px 18px;border:1px solid rgba(201,168,104,.55);background:rgba(201,168,104,.08);max-width:60ch}
+.fca-migr b{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--or);font-weight:600;white-space:nowrap}
+.fca-migr span{font-size:14.5px;line-height:1.5;color:rgba(245,241,232,.82)}
+.fca-migr a{color:var(--or);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.fca-offer .migr{font-size:14px;line-height:1.5;border-left:2px solid var(--or);padding-left:12px}
 .fca-note{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--texte-mute);margin-top:22px}
 .bg-charbon .fca-note{color:rgba(245,241,232,.45)}
 `;
@@ -201,8 +222,16 @@ export default function ApplicationPage() {
               Ce qu&apos;il y a dedans <span className="arrow">↓</span>
             </a>
           </div>
+          <div className="fca-migr">
+            <b>Migration offerte</b>
+            <span>
+              Vous changez de logiciel ? Nous reprenons gratuitement vos logements, vos réservations, vos
+              propriétaires et vos prestataires, et nous vous accompagnons jusqu&apos;au bout.{' '}
+              <a href="#changer-de-logiciel">Comment ça se passe</a>
+            </span>
+          </div>
           <p className="fca-note">
-            Connexion directe certifiée · Sans abonnement pour les propriétaires · Conciergeries : 30 jours offerts
+            Connexion directe certifiée · Migration offerte · Sans abonnement pour les propriétaires · Conciergeries : 30 jours offerts
           </p>
         </div>
       </section>
@@ -1006,7 +1035,7 @@ export default function ApplicationPage() {
               Rejoindre la communauté <span className="arrow">→</span>
             </a>
           </div>
-          <p className="fca-note">30 jours offerts sur tout votre portefeuille · Sans engagement</p>
+          <p className="fca-note">30 jours offerts sur tout votre portefeuille · Migration offerte · Sans engagement</p>
         </div>
       </section>
 
@@ -1060,6 +1089,11 @@ export default function ApplicationPage() {
               <p>
                 Vous essayez sur l&apos;ensemble de vos logements avant de vous engager.
               </p>
+              <p className="migr">
+                <strong>Migration offerte.</strong> Vous venez d&apos;un autre logiciel (SuperHote, Smoobu,
+                Lodgify, Beds24…) : nous reprenons gratuitement vos logements, réservations, propriétaires
+                et prestataires.
+              </p>
               <p className="price">
                 30 jours <em>offerts</em>
               </p>
@@ -1098,6 +1132,47 @@ export default function ApplicationPage() {
           </p>
         </div>
       </section>
+
+      {/* -------------------------------------------------------------- FAQ */}
+      <section className="bg-sable" id="changer-de-logiciel">
+        <div className="container">
+          <div className="faq-grid">
+            <div className="section-head">
+              <p className="eyebrow">
+                13 <span className="or-mark">—</span> Questions fréquentes
+              </p>
+              <h2 className="title">
+                Changer de logiciel, <em>sans tout ressaisir.</em>
+              </h2>
+              <span className="gold-rule" />
+            </div>
+            <div className="faq-list">
+              {FAQ.map((f, i) => (
+                <details key={f.q} className="faq-item" style={{ padding: '24px 0' }} open={i === 0}>
+                  <summary
+                    className="faq-q"
+                    style={{ listStyle: 'none', cursor: 'pointer', display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '16px' }}
+                  >
+                    <span>{f.q}</span>
+                    <span className="faq-icon" aria-hidden="true" />
+                  </summary>
+                  <div className="faq-a-inner" style={{ paddingTop: '16px' }}>{f.a}</div>
+                </details>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: FAQ.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+          }),
+        }}
+      />
 
       {/* -------------------------------------------------------- CTA FINAL */}
       <section className="final-cta">
