@@ -313,13 +313,13 @@ export default function ApplicationPage() {
         <div className="container">
           <div className="section-head">
             <p className="eyebrow">
-              01 <span className="or-mark">—</span> Full Channel · Channel manager certifié
+              01 <span className="or-mark">—</span> Full Channex · Channel manager certifié
             </p>
             <h2 className="title">
               Toutes vos plateformes, <em>branchées en direct.</em>
             </h2>
             <p className="lede">
-              Le channel manager n&apos;est plus un abonnement de plus : Full Channel est intégré à
+              Le channel manager n&apos;est plus un abonnement de plus : Full Channex est intégré à
               l&apos;application, et il a passé la certification officielle de
               connexion aux plateformes : Airbnb, Booking.com, Expedia, Vrbo, Agoda, Google et bien d&apos;autres.
             </p>
@@ -332,7 +332,7 @@ export default function ApplicationPage() {
                 <span className="fca-dot" />
                 <span className="fca-dot" />
                 <span className="fca-dot" />
-                <span className="fca-bar-t">Full Channel — samedi 19 décembre</span>
+                <span className="fca-bar-t">Full Channex — samedi 19 décembre</span>
               </div>
               <div className="fca-cal">
                 <div className="fca-cal-row">
@@ -540,7 +540,7 @@ export default function ApplicationPage() {
                 Une rotation sans prestataire à J-1, elle, ne se pose pas : elle se règle.
               </p>
               <p>
-                Le planning est relié à <strong>Full Channel</strong>, notre channel manager certifié : les
+                Le planning est relié à <strong>Full Channex</strong>, notre channel manager certifié : les
                 arrivées et les départs remontent seuls, et les missions se créent avec eux. Vous avez déjà
                 un autre outil ? On s&apos;y synchronise aussi.
               </p>
