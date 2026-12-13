@@ -17,11 +17,12 @@ import { usePathname } from 'next/navigation';
 
 const NAV_LINKS = [
   { href: '/logements', label: 'Nos logements' },
-  { href: '/services', label: 'Services' }, { href: '/application', label: 'Application' },
-  { href: '/blog', label: 'Blog' },
+  { href: '/services', label: 'Services' },
   { href: '/a-propos', label: 'À propos' },
+  { href: '/blog', label: 'Blog' },
   { href: '/devenir-prestataire', label: 'Recrutement' },
   { href: '/lancer-une-conciergerie', label: 'Entrepreneurs' },
+  { href: '/application', label: 'Application' },
   { href: '/contact', label: 'Contact' },
 ] as const;
 
