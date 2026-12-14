@@ -80,6 +80,9 @@ export function Footer() {
               <Link href="/menage-airbnb-nevers">Ménage Airbnb à Nevers</Link>
             </li>
             <li>
+              <Link href="/services#collecte-linge">Collecte de linge à domicile</Link>
+            </li>
+            <li>
               <Link href="/blog">Blog</Link>
             </li>
             <li>
