@@ -117,7 +117,7 @@ const COLLECTE_ETAPES = [
   { label: 'Vous choisissez le jour de passage', detail: 'Matin, après-midi ou soir, avec votre poids de linge estimé. Sans créer de compte.' },
   { label: 'Pesée devant vous', detail: 'Le sac est pesé chez vous. Vous payez par carte sur place, sur un lien reçu par SMS.' },
   { label: 'Lavage et séchage en laverie', detail: 'Dans nos laveries de Nevers. Sans repassage.' },
-  { label: 'Livraison sous 24 h', detail: 'Votre linge propre vous est rapporté à domicile.' },
+  { label: 'Livraison à domicile', detail: 'Propre et plié sous 24 h, jours ouvrés.' },
 ];
 
 const INCLUS = [
@@ -279,7 +279,7 @@ export default function ServicesPage() {
             <div className="reveal">
               <p style={{ fontSize: 'clamp(15px, 1.2vw, 17px)', lineHeight: 1.75, color: 'var(--vert-deep)', marginBottom: 32 }}>
                 À Nevers et dans les communes voisines, nous passons prendre votre linge chez vous, nous le lavons et
-                nous vous le rapportons propre sous 24 h.
+                nous vous le rapportons. Propre et plié sous 24 h, jours ouvrés.
               </p>
               <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
                 {COLLECTE_ETAPES.map((item) => (
