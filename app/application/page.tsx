@@ -143,6 +143,9 @@ const css = `
 
 .fca-hero h1{font-size:clamp(42px,6.4vw,92px);line-height:1;letter-spacing:-.02em;max-width:15ch;margin:18px 0 28px;color:var(--ivoire)}
 .fca-hero h1 em{color:var(--or);font-style:italic}
+.fca-demo-note{font-size:15px;line-height:1.5;color:rgba(245,241,232,.72);max-width:52ch;margin:16px 0 0}
+.fca-demo-note a{color:var(--or);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.final-cta .fca-demo-note{font-size:15px;margin:-8px auto 0}
 .fca-hero .lede{font-size:clamp(17px,1.4vw,20px);line-height:1.6;color:rgba(245,241,232,.78);max-width:60ch;margin-bottom:36px}
 .fca-vs{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--ligne);border:1px solid var(--ligne);margin-top:clamp(40px,5vw,64px)}
 @media(max-width:760px){.fca-vs{grid-template-columns:1fr}}
@@ -215,13 +218,17 @@ export default function ApplicationPage() {
             de 40 logements, pour celles qui veulent en piloter davantage sans s&apos;épuiser.
           </p>
           <div className="hero-actions">
-            <a className="btn btn-gold" href="https://fullconciergerie.fr/login">
+            <a className="btn btn-gold" href="https://fullconciergerie.fr/demo">
+              Essayer la démo, sans inscription <span className="arrow">→</span>
+            </a>
+            <a className="btn btn-ghost-light" href="https://fullconciergerie.fr/login">
               Créer mon compte <span className="arrow">→</span>
             </a>
-            <a className="btn btn-ghost-light" href="#dedans">
-              Ce qu&apos;il y a dedans <span className="arrow">↓</span>
-            </a>
           </div>
+          <p className="fca-demo-note">
+            Un espace déjà rempli, rien n&apos;est envoyé. Créez votre compte quand vous voulez.{' '}
+            <a href="#dedans">Voir ce qu&apos;il y a dedans</a>
+          </p>
           <div className="fca-migr">
             <b>Migration offerte</b>
             <span>
@@ -1193,7 +1200,10 @@ export default function ApplicationPage() {
           </p>
           <span className="gold-rule" />
           <div className="actions">
-            <a className="btn btn-gold" href="https://fullconciergerie.fr/login">
+            <a className="btn btn-gold" href="https://fullconciergerie.fr/demo">
+              Essayer la démo, sans inscription <span className="arrow">→</span>
+            </a>
+            <a className="btn btn-ghost-light" href="https://fullconciergerie.fr/login">
               Créer mon compte <span className="arrow">→</span>
             </a>
             <Link className="btn btn-ghost-light" href="/estimation">
@@ -1203,6 +1213,9 @@ export default function ApplicationPage() {
               Lancer ma conciergerie <span className="arrow">→</span>
             </Link>
           </div>
+          <p className="fca-demo-note">
+            Un espace déjà rempli, rien n&apos;est envoyé. Créez votre compte quand vous voulez.
+          </p>
         </div>
       </section>
     </>
