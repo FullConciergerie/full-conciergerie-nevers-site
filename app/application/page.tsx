@@ -146,6 +146,7 @@ const css = `
 .fca-demo-note{font-size:15px;line-height:1.5;color:rgba(245,241,232,.72);max-width:52ch;margin:16px 0 0}
 .fca-demo-note a{color:var(--or);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
 .final-cta .fca-demo-note{font-size:15px;margin:-8px auto 0}
+@media(max-width:760px){.fca-hero .container{display:flex;flex-direction:column;align-items:stretch}.fca-hero h1{margin-bottom:24px}.fca-hero .lede{order:5;margin:28px 0 0}.fca-hero .fca-migr{order:6}.fca-hero .fca-note{order:7}.fca-hero .hero-actions{gap:12px}.fca-hero .hero-actions .btn{width:100%;justify-content:center}}
 .fca-hero .lede{font-size:clamp(17px,1.4vw,20px);line-height:1.6;color:rgba(245,241,232,.78);max-width:60ch;margin-bottom:36px}
 .fca-vs{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--ligne);border:1px solid var(--ligne);margin-top:clamp(40px,5vw,64px)}
 @media(max-width:760px){.fca-vs{grid-template-columns:1fr}}
