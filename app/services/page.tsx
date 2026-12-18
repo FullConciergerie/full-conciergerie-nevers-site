@@ -111,6 +111,15 @@ const SERVICES = [
   },
 ];
 
+/** Page de demande de collecte, dans l'application (formulaire sans compte). */
+const COLLECTE_URL = 'https://fullconciergerie.fr/collecte-linge';
+const COLLECTE_ETAPES = [
+  { label: 'Vous choisissez le jour de passage', detail: 'Matin, après-midi ou soir, avec votre poids de linge estimé. Sans créer de compte.' },
+  { label: 'Pesée devant vous', detail: 'Le sac est pesé chez vous. Vous payez par carte sur place, sur un lien reçu par SMS.' },
+  { label: 'Lavage et séchage en laverie', detail: 'Dans nos laveries de Nevers. Sans repassage.' },
+  { label: 'Livraison à domicile', detail: 'Propre et plié sous 24 h, jours ouvrés.' },
+];
+
 const INCLUS = [
   'Assurance dégâts voyageurs',
   'Rapport mensuel détaillé',
@@ -245,6 +254,54 @@ export default function ServicesPage() {
           </div>
         </section>
       ))}
+
+      {/* ══ PARTICULIERS : RETRAIT ET LAVAGE DE LINGE ══ */}
+      <section
+        id="collecte-linge"
+        style={{ background: 'var(--vert-sauge)', paddingTop: 'clamp(56px, 8vw, 96px)', paddingBottom: 'clamp(56px, 8vw, 96px)' }}
+      >
+        <div className="container">
+          <div className="service-section-grid">
+            <div className="reveal service-col-sticky" style={{ position: 'sticky', top: 96 }}>
+              <p className="eyebrow">
+                <span className="or-mark">✦</span>&nbsp; Pour les particuliers
+              </p>
+              <h2 className="serif" style={{ fontSize: 'clamp(24px, 2.5vw, 34px)', color: 'var(--vert-deep)', lineHeight: 1.1, margin: '16px 0 12px' }}>
+                Retrait et lavage de linge à domicile
+              </h2>
+              <p className="serif" style={{ fontSize: 'clamp(26px, 3vw, 38px)', color: 'var(--vert-deep)', lineHeight: 1.1 }}>
+                <em>3 € le kilo</em>
+              </p>
+              <p style={{ fontSize: 14, color: 'var(--vert-deep)', lineHeight: 1.6, marginTop: 8 }}>
+                Minimum 6 kg facturés (18 €). Collecte et livraison incluses. Sans repassage.
+              </p>
+            </div>
+            <div className="reveal">
+              <p style={{ fontSize: 'clamp(15px, 1.2vw, 17px)', lineHeight: 1.75, color: 'var(--vert-deep)', marginBottom: 32 }}>
+                À Nevers et dans les communes voisines, nous passons prendre votre linge chez vous, nous le lavons et
+                nous vous le rapportons. Propre et plié sous 24 h, jours ouvrés.
+              </p>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
+                {COLLECTE_ETAPES.map((item) => (
+                  <div key={item.label} style={{ display: 'flex', gap: 16, paddingBottom: 20, borderBottom: '1px solid var(--ligne)' }}>
+                    <span style={{ flexShrink: 0, width: 6, height: 6, borderRadius: '50%', background: 'var(--or)', marginTop: 7 }} />
+                    <div>
+                      <p style={{ fontWeight: 500, color: 'var(--vert-deep)', fontSize: 15, marginBottom: 4 }}>{item.label}</p>
+                      <p style={{ fontSize: 13, color: 'var(--vert-deep)', lineHeight: 1.6 }}>{item.detail}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+              <div style={{ marginTop: 28 }}>
+                <a href={COLLECTE_URL} className="btn btn-gold">
+                  Demander une collecte
+                  <span className="arrow" aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* ══ TOUJOURS INCLUS ══ */}
       <section className="bg-charbon" style={{ paddingTop: 'clamp(56px,8vw,96px)', paddingBottom: 'clamp(56px,8vw,96px)' }}>
