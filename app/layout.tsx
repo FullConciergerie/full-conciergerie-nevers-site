@@ -1,41 +1,13 @@
 import type { Metadata } from 'next';
-import { Cormorant_Garamond, Manrope, Dancing_Script, JetBrains_Mono } from 'next/font/google';
+import { fontVariables } from './fonts';
 import { Analytics } from '@vercel/analytics/next';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 import './globals.css';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { WhatsAppButton } from './components/WhatsAppButton';
+import { WhatsAppDodge } from './components/WhatsAppDodge';
 import { RevealObserver } from './components/RevealObserver';
-
-// Cormorant Garamond — serif élégant pour les titres (vintage / luxe)
-const cormorant = Cormorant_Garamond({
-  variable: '--font-cormorant',
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
-  style: ['normal', 'italic'],
-});
-
-// Manrope — sans-serif lisible pour le corps
-const manrope = Manrope({
-  variable: '--font-manrope',
-  subsets: ['latin'],
-  weight: ['300', '400', '500', '600', '700'],
-});
-
-// Dancing Script — cursive pour reprendre "Full Nevers" du logo
-const dancing = Dancing_Script({
-  variable: '--font-dancing',
-  subsets: ['latin'],
-  weight: ['400', '500', '600'],
-});
-
-// JetBrains Mono — mono pour les eyebrows / labels de la landing v2
-const jetbrains = JetBrains_Mono({
-  variable: '--font-jetbrains',
-  subsets: ['latin'],
-  weight: ['400', '500'],
-});
 
 const SITE_URL = 'https://full-nevers-conciergerie.fr';
 const SITE_NAME = 'Full Conciergerie - Nevers';
@@ -126,7 +98,8 @@ export default function RootLayout({
   return (
     <html
       lang="fr"
-      className={`${cormorant.variable} ${manrope.variable} ${dancing.variable} ${jetbrains.variable} h-full antialiased`}
+      className="h-full antialiased"
+      style={fontVariables}
     >
       <body className="min-h-full flex flex-col font-sans">
         <Header />
@@ -134,6 +107,7 @@ export default function RootLayout({
         <Footer />
         {/* Bouton WhatsApp flottant — toutes les pages */}
         <WhatsAppButton />
+        <WhatsAppDodge />
         {/* Scroll-reveal global — anime les éléments .reveal sur toutes les pages */}
         <RevealObserver />
         {/* Vercel Analytics — RGPD-compliant, sans cookies */}
