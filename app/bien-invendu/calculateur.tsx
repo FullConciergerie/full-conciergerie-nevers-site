@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { HONEYPOT_FIELD, STARTED_AT_FIELD } from '@/lib/anti-spam';
 import { submitBienInvendu } from './actions';
 import { EVENTS, track } from '@/lib/analytics';
+import { reseauDeLAdresse } from '@/lib/reseau';
 
 const PLATEFORME = 0.15;
 const FRAIS = 0.12;
@@ -150,6 +151,7 @@ function Formulaire({ simulation }: { simulation: { charges: number; net: number
     fd.set('net', String(Math.round(simulation.net)));
     fd.set('prix', String(Math.round(simulation.prix)));
     fd.set('nuits', String(simulation.nuits));
+    fd.set('reseau', reseauDeLAdresse(window.location.search));
     setPending(true);
     const res = await submitBienInvendu(fd);
     setPending(false);
