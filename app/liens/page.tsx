@@ -21,13 +21,15 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = { themeColor: '#0f2625' };
 
+// `cle` : nom du bouton dans la mesure d'audience (événement clic_lien_bio). Ne pas le changer
+// quand l'adresse ou le libellé change : les chiffres resteraient coupés en deux.
 const LIENS = [
   // Provisoire : à remplacer par l'adresse du tunnel VSL.
-  { label: 'Propriétaire : ne vendez pas à perte', href: '/bien-invendu' },
-  { label: 'Confier mon bien en gestion', href: 'https://full-nevers-conciergerie.fr' },
-  { label: 'Devenir concierge : formation gratuite', href: 'https://fullconciergerie.systeme.io/formation-conciergerie' },
-  { label: 'Logiciel Full Conciergerie', href: 'https://full-nevers-conciergerie.fr/application' },
-  { label: 'Mon parcours', href: 'https://tdconseils.fr/delil-torgursul' },
+  { cle: 'ne_pas_vendre_a_perte', label: 'Propriétaire : ne vendez pas à perte', href: '/bien-invendu' },
+  { cle: 'gestion', label: 'Confier mon bien en gestion', href: 'https://full-nevers-conciergerie.fr' },
+  { cle: 'formation_concierge', label: 'Devenir concierge : formation gratuite', href: 'https://fullconciergerie.systeme.io/formation-conciergerie' },
+  { cle: 'logiciel', label: 'Logiciel Full Conciergerie', href: 'https://full-nevers-conciergerie.fr/application' },
+  { cle: 'parcours', label: 'Mon parcours', href: 'https://tdconseils.fr/delil-torgursul' },
 ] as const;
 
 export default function LiensPage() {
@@ -42,8 +44,8 @@ export default function LiensPage() {
       <nav aria-label="Liens">
         <ul>
           {LIENS.map((lien) => (
-            <li key={lien.label}>
-              <a href={lien.href}>
+            <li key={lien.cle}>
+              <a href={lien.href} data-lien-bio={lien.cle}>
                 <span>{lien.label}</span>
                 <span className="liens-fleche" aria-hidden="true">→</span>
               </a>
