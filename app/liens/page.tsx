@@ -53,7 +53,7 @@ export default function LiensPage() {
       </nav>
 
       <footer>
-        Delil TORGURSUL EI, agent commercial indépendant iad France, immatriculé au RSAC de Nevers sous le n° 791 851 793.
+        Delil TORGURSUL EI, agent commercial indépendant iad France, immatriculé au RSAC de Nevers sous le <span className="liens-numero">n° 791 851 793</span>.
       </footer>
     </div>
   );
