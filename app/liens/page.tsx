@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import Image from 'next/image';
+import { LienBio } from './LienBio';
 import './liens.css';
 
 /**
@@ -23,14 +24,15 @@ export const viewport: Viewport = { themeColor: '#0f2625' };
 
 // `cle` : nom du bouton dans la mesure d'audience (événement clic_lien_bio). Ne pas le changer
 // quand l'adresse ou le libellé change : les chiffres resteraient coupés en deux.
-const LIENS = [
-  // Provisoire : à remplacer par l'adresse du tunnel VSL.
-  { cle: 'ne_pas_vendre_a_perte', label: 'Propriétaire : ne vendez pas à perte', href: '/bien-invendu' },
+// `transmettreReseau` : le réseau d'origine (?utm_source=instagram) suit le visiteur sur la page ouverte.
+const LIENS: { cle: string; label: string; href: string; transmettreReseau?: boolean }[] = [
+  // Provisoire : à remplacer par l'adresse du tunnel VSL (le réseau sera transmis de la même façon).
+  { cle: 'ne_pas_vendre_a_perte', label: 'Propriétaire : ne vendez pas à perte', href: '/bien-invendu', transmettreReseau: true },
   { cle: 'gestion', label: 'Confier mon bien en gestion', href: 'https://full-nevers-conciergerie.fr' },
   { cle: 'formation_concierge', label: 'Devenir concierge : formation gratuite', href: 'https://fullconciergerie.systeme.io/formation-conciergerie' },
   { cle: 'logiciel', label: 'Logiciel Full Conciergerie', href: 'https://full-nevers-conciergerie.fr/application' },
   { cle: 'parcours', label: 'Mon parcours', href: 'https://tdconseils.fr/delil-torgursul' },
-] as const;
+];
 
 export default function LiensPage() {
   return (
@@ -45,10 +47,7 @@ export default function LiensPage() {
         <ul>
           {LIENS.map((lien) => (
             <li key={lien.cle}>
-              <a href={lien.href} data-lien-bio={lien.cle}>
-                <span>{lien.label}</span>
-                <span className="liens-fleche" aria-hidden="true">→</span>
-              </a>
+              <LienBio cle={lien.cle} label={lien.label} href={lien.href} transmettreReseau={lien.transmettreReseau ?? false} />
             </li>
           ))}
         </ul>
