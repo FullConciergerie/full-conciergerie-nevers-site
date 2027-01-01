@@ -52,7 +52,8 @@ if (POSTHOG_KEY) {
       mask_personal_data_properties: true,
     });
 
-    // Clic vers l'application (tout lien vers fullconciergerie.fr, sur toutes les pages).
+    // Clic vers l'application (tout lien vers fullconciergerie.fr, sur toutes les pages), et
+    // clic sur un bouton de la page « /liens » (repéré par son attribut data-lien-bio).
     document.addEventListener(
       'click',
       (event) => {
@@ -63,6 +64,14 @@ if (POSTHOG_KEY) {
           url = new URL(link.href);
         } catch {
           return;
+        }
+        const bouton = link.dataset.lienBio;
+        if (bouton) {
+          posthog.capture(
+            EVENTS.clicLienBio,
+            { bouton, destination: url.origin + url.pathname, page: window.location.pathname },
+            { send_instantly: true, transport: 'sendBeacon' },
+          );
         }
         if (!APP_HOSTS.has(url.hostname)) return;
         posthog.capture(

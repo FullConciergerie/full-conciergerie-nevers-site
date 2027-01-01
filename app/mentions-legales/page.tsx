@@ -144,7 +144,8 @@ export default function MentionsLegalesPage() {
         <p style={text}>
           <strong style={{ color: 'var(--vert-deep)', fontWeight: 600 }}>Ce qui est mesuré.</strong> Les pages
           consultées, le site d&apos;où vous venez, le type d&apos;appareil et de navigateur, une
-          localisation approximative (pays, ville), les clics vers notre application et le fait
+          localisation approximative (pays, ville), les clics vers notre application, les clics sur les
+          boutons de notre page de liens et le fait
           qu&apos;un formulaire a bien été envoyé. Le contenu des formulaires n&apos;est jamais transmis à
           l&apos;outil de mesure, et votre navigation n&apos;est pas enregistrée en vidéo.
         </p>

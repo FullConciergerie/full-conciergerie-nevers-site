@@ -17,6 +17,8 @@ export const EVENTS = {
   lancerConciergerieEnvoye: 'lancer_conciergerie_envoye',
   /** Clic sur un lien vers l'application (fullconciergerie.fr). */
   clicApplication: 'clic_application',
+  /** Clic sur un bouton de la page « /liens » (lien en bio) ; propriété `bouton`. */
+  clicLienBio: 'clic_lien_bio',
 } as const;
 
 export type AnalyticsEvent = (typeof EVENTS)[keyof typeof EVENTS];

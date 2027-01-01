@@ -1,0 +1,59 @@
+/* Page « /liens » : mobile d'abord, une seule colonne. L'or ne sert que d'accent. */
+/* Fond vert aussi au-delà de la page (rebond du défilement sur iPhone). */
+html:has(.liens), body:has(.liens) { background: var(--vert-deep); }
+
+.liens {
+  min-height: 100vh;
+  min-height: 100svh;
+  background: var(--vert-deep);
+  color: var(--ivoire);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  padding: 48px 20px 28px;
+  font-family: var(--sans);
+}
+.liens-profil { text-align: center; }
+.liens-photo {
+  width: 128px;
+  height: 128px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  object-fit: cover;
+  outline: 1px solid var(--or);
+  outline-offset: 5px;
+}
+.liens h1 { font-size: 40px; font-weight: 500; }
+.liens-profil p { margin-top: 10px; font-size: 14px; line-height: 1.5; color: rgba(245, 241, 232, 0.78); }
+
+.liens nav { width: 100%; max-width: 460px; }
+.liens ul { list-style: none; display: grid; gap: 12px; }
+.liens li a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 60px;
+  padding: 16px;
+  border: 1px solid rgba(245, 241, 232, 0.28);
+  background: rgba(245, 241, 232, 0.05);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.35;
+  transition: border-color 200ms ease, background-color 200ms ease;
+}
+.liens li a:hover { border-color: var(--or); background: rgba(245, 241, 232, 0.09); }
+.liens li a:focus-visible { outline: 2px solid var(--or); outline-offset: 3px; }
+.liens-fleche { flex-shrink: 0; color: var(--or); }
+
+.liens footer {
+  margin-top: auto;
+  max-width: 460px;
+  text-align: center;
+  text-wrap: balance;
+  font-size: 12px;
+  line-height: 1.6;
+  color: rgba(245, 241, 232, 0.68);
+}
+.liens-numero { white-space: nowrap; }
