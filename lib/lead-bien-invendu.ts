@@ -1,4 +1,5 @@
 import { isSpam } from '@/lib/anti-spam';
+import { nomReseau } from '@/lib/reseau';
 import { saveContactWithTag } from '@/lib/systemeio';
 
 /**
@@ -55,6 +56,8 @@ export async function handleLead(formData: FormData, source: LeadSource): Promis
   const net = num(formData.get('net'));
   const prix = num(formData.get('prix'));
   const nuits = num(formData.get('nuits'));
+  // Vient du navigateur : revérifié ici. Écrit dans l'e-mail seulement, pas transmis à systeme.io.
+  const reseau = nomReseau(formData.get('reseau'));
 
   const saved = await saveContactWithTag(email, TAGS[source], [
     { slug: 'first_name', value: firstName },
@@ -71,6 +74,7 @@ export async function handleLead(formData: FormData, source: LeadSource): Promis
           <li><strong>Prénom :</strong> ${esc(firstName)}</li>
           <li><strong>E-mail :</strong> ${esc(email)}</li>
           <li><strong>Code postal du bien :</strong> ${esc(postcode)}</li>
+          ${reseau ? `<li><strong>Réseau d'origine :</strong> ${esc(reseau)}</li>` : ''}
         </ul>
         ${
           charges !== null || net !== null

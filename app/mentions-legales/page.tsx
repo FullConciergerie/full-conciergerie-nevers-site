@@ -103,7 +103,9 @@ export default function MentionsLegalesPage() {
         <p style={text}>
           Les formulaires du site (demande de devis, contact, estimation, candidature prestataire)
           recueillent les informations que vous saisissez : nom, adresse email, téléphone,
-          informations sur votre logement et votre message.
+          informations sur votre logement et votre message. Si vous demandez notre guide « bien
+          invendu » en venant d&apos;un de nos liens sur les réseaux sociaux, le nom de ce réseau (par
+          exemple Instagram) est joint à votre demande, pour savoir comment vous nous avez connus.
         </p>
         <p style={text}>
           <strong style={{ color: 'var(--vert-deep)', fontWeight: 600 }}>Finalité.</strong> Ces données servent
