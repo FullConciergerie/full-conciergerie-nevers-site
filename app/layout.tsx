@@ -8,6 +8,7 @@ import { Footer } from './components/Footer';
 import { WhatsAppButton } from './components/WhatsAppButton';
 import { WhatsAppDodge } from './components/WhatsAppDodge';
 import { RevealObserver } from './components/RevealObserver';
+import { HorsPageLiens } from './components/HorsPageLiens';
 
 const SITE_URL = 'https://full-nevers-conciergerie.fr';
 const SITE_NAME = 'Full Conciergerie - Nevers';
@@ -102,12 +103,16 @@ export default function RootLayout({
       style={fontVariables}
     >
       <body className="min-h-full flex flex-col font-sans">
-        <Header />
+        <HorsPageLiens>
+          <Header />
+        </HorsPageLiens>
         <main className="flex-1">{children}</main>
-        <Footer />
-        {/* Bouton WhatsApp flottant — toutes les pages */}
-        <WhatsAppButton />
-        <WhatsAppDodge />
+        <HorsPageLiens>
+          <Footer />
+          {/* Bouton WhatsApp flottant — toutes les pages sauf « /liens » */}
+          <WhatsAppButton />
+          <WhatsAppDodge />
+        </HorsPageLiens>
         {/* Scroll-reveal global — anime les éléments .reveal sur toutes les pages */}
         <RevealObserver />
         {/* Vercel Analytics — RGPD-compliant, sans cookies */}
